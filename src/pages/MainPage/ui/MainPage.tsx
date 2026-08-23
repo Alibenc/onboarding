@@ -9,7 +9,7 @@ export const MainPage: FC<MainPageProps> = ({ className = '' }) => {
     return(
         <div>
             mainPage
-            <h1>Перейдите на страницу <Link to={'supplies'}>Склад</Link></h1>
+            <h1>Перейдите на страницу <Link to={'onboarding'}>Склад</Link></h1>
         </div>
     )
 }
