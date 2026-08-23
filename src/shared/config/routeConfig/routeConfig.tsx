@@ -12,7 +12,7 @@ export enum AppRoutes {
 
 export const RoutePath: Record<AppRoutes, string> = {
     [AppRoutes.MAIN]: '/',
-    [AppRoutes.SUPPLIES]: '/supplies',
+    [AppRoutes.SUPPLIES]: '/onboarding',
 };
 
 export const routeConfig: Record<AppRoutes, RouteProps> = {

@@ -5,7 +5,7 @@ export const navItems = [
     },
     {
         label: 'Склад',
-        path: '/supplies',
+        path: '/onboarding',
     },
     {
         label: 'Аналитика',
