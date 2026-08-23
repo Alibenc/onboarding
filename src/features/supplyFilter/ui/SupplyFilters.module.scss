@@ -1,0 +1,52 @@
+@use '@/shared/styles/variables/colors' as v;
+
+.filterContainer {
+    background-color: #f8fafc;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px 16px;
+}
+
+.filterItem {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    svg {
+        width: 12px;
+        height: 12px;
+        font-size: 12px;
+    }
+}
+
+
+.selectInput {
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+    font-size: 14px !important;
+
+
+    :global(.MuiOutlinedInput-notchedOutline) {
+        border: 1px solid v.$grayLight !important;
+        transition: border-color 0.3s ease 0s;
+    }
+
+    &:hover :global(.MuiOutlinedInput-notchedOutline), &:global(.Mui-focused) :global(.MuiOutlinedInput-notchedOutline) {
+        border-color: v.$primaryColor !important;
+    }
+
+    :global(.MuiSelect-select) {
+        padding: 8px 12px !important;
+        display: flex;
+        align-items: center;
+    }
+}
+
+.placeholder {
+    color: #94a3b8;
+}

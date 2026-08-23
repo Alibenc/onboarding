@@ -1,0 +1,18 @@
+@use '@/shared/styles/variables/colors' as v;
+
+.tabHeader {
+    color: v.$gray;
+    padding: 5px 10px;
+    background: v.$grayLight;
+    display: inline-block;
+    border-radius: 9px 9px 0 0;
+}
+.mainContent {
+    background: v.$white;
+    border: 0.5px solid v.$grayLight;
+    padding: 20px;
+    border-radius: 0 9px 9px 9px;
+}
+.mainContent > *:not(:first-child) {
+    margin-top: 20px;
+}

@@ -1,0 +1,90 @@
+@use '@/shared/styles/variables/colors' as v;
+
+.paginationWrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 16px 0 8px 0;
+}
+
+.pagesGroup {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.numbersGroup {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pageBtn {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: transparent;
+    border: 1px solid v.$grayLight;
+    color: v.$black;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease-in-out;
+
+    &:hover:not(.active) {
+        background-color: #f1f5f9;
+    }
+
+    &.active {
+        background-color: v.$primaryColor;
+        color: v.$white;
+        font-weight: 600;
+    }
+}
+
+.arrowBtn {
+    background: transparent !important;
+    color: #64748b !important;
+
+    &:disabled {
+        color: #cbd5e1 !important;
+    }
+}
+.rowsPerPageGroup {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.label {
+    font-size: 13px !important;
+    color: #475569 !important;
+    font-weight: 400 !important;
+}
+
+.select {
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+    font-size: 13px !important;
+
+    :global(.MuiSelect-select) {
+        padding: 6px 30px 6px 10px !important;
+        display: flex;
+        align-items: center;
+    }
+
+    :global(.MuiOutlinedInput-notchedOutline) {
+        border-color: #e2e8f0 !important;
+    }
+
+    &:hover :global(.MuiOutlinedInput-notchedOutline) {
+        border-color: #cbd5e1 !important;
+    }
+
+    svg {
+        font-size: 16px !important;
+    }
+}

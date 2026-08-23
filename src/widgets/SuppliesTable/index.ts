@@ -1,0 +1,1 @@
+export { SuppliesTable } from './ui/SuppliesTable';

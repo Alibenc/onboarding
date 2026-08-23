@@ -1,0 +1,119 @@
+@use '@/shared/styles/variables/colors' as v;
+
+.tableWrapper {
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.table {
+    border-collapse: collapse;
+}
+.head {
+    background-color: v.$blueLight;
+
+    :global(.MuiTableCell-head) {
+        color: v.$gray;
+        font-size: 11px;
+        font-weight: 600;
+        padding: 10px 12px;
+        border-bottom: none;
+        text-transform: uppercase;
+    }
+}
+
+.headCell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+}
+
+.sortIcon {
+    font-size: 14px !important;
+    color: v.$gray;
+    cursor: pointer;
+}
+
+.row {
+    &:nth-of-type(even) {
+        opacity: 0.5;
+    }
+
+    :global(.MuiTableCell-body) {
+        font-size: 14px;
+        color: #334155;
+        padding: 14px;
+        border-bottom: 1px solid #f1f5f9;
+    }
+}
+
+.mainText {
+    color: #1e293b;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.mutedText {
+    color: #94a3b8;
+}
+
+.subText {
+    font-size: 11px !important;
+    color: #64748b !important;
+}
+
+.dateTimeRow {
+    display: flex;
+    gap: 6px;
+    color: #94a3b8;
+}
+
+.statusSuccess {
+    background-color: #dcfce7 !important;
+    color: #16a34a !important;
+
+}
+
+.statusError {
+    background-color: #ffe4e6 !important;
+    color: #f43f5e !important;
+}
+
+.statusSuccess, .statusError {
+    font-weight: 500 !important;
+    font-size: 14px !important;
+    border-radius: 6px !important;
+    padding: 5px 10px !important;
+    display: inline !important;
+    min-width: auto !important;
+}
+.statusSuccess span, .statusError span {
+    padding: 0 !important;
+}
+.statusCell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quantity {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.head th {
+    position: relative;
+}
+.head th:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    height: 65%;
+    width: 0.5px;
+    background: v.$grayLight;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    //border-right: 0.5px solid v.$grayLight;
+}

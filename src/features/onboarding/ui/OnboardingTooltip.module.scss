@@ -1,0 +1,37 @@
+@use '@/shared/styles/variables/colors' as v;
+
+.tooltip {
+    padding: 30px;
+    max-width: 390px;
+    background-color: #fff;
+    position: relative;
+    border-radius: 20px;
+}
+.bottom {
+    margin-top: 20px;
+}
+
+.bottom, .actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.bottom {
+    align-items: flex-end;
+    justify-content: space-between;
+}
+.actions {
+    gap: 10px;
+}
+.close {
+    background: transparent;
+    border: none;
+    font-size: 30px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+.step {
+    color: v.$gray;
+}
